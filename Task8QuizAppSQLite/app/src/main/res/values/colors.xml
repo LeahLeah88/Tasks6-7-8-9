@@ -1,0 +1,9 @@
+<resources>
+    <color name="md_theme_light_primary">#3F51B5</color>
+    <color name="md_theme_light_background">#FFFFFF</color>
+    <color name="md_theme_dark_primary">#B9C3FF</color>
+    <color name="md_theme_dark_background">#111216</color>
+
+    <color name="ic_launcher_background">#E8EAF6</color>
+    <color name="splash_background">#3F51B5</color>
+</resources>

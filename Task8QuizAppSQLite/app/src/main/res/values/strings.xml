@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">QuizAppSQLite</string>
+
+    <string name="nav_name">Имя</string>
+    <string name="nav_quiz">Тест</string>
+    <string name="nav_result">Результат</string>
+
+    <string name="name_title">Введите имя</string>
+    <string name="hint_name">Имя</string>
+    <string name="btn_start">Начать тест</string>
+    <string name="name_hint">Имя сохраняется в SharedPreferences и будет подставляться автоматически.</string>
+
+    <string name="quiz_progress_placeholder">Вопрос 1/5</string>
+    <string name="quiz_question_placeholder">Тут будет вопрос…</string>
+    <string name="quiz_progress">Вопрос %1$d/%2$d</string>
+    <string name="btn_restart">Перезапустить тест</string>
+    <string name="quiz_hint">После выбора варианта автоматически открывается следующий вопрос.</string>
+
+    <string name="result_title_placeholder">Результат</string>
+    <string name="result_score_placeholder">0/5</string>
+    <string name="result_title">Готово, %1$s!</string>
+    <string name="result_score">Ваш результат: %1$d/%2$d</string>
+    <string name="btn_again">Снова</string>
+    <string name="result_hint">Вопросы хранятся в SQLite. Имя — в SharedPreferences.</string>
+
+    <string name="error_required">Обязательное поле</string>
+</resources>
