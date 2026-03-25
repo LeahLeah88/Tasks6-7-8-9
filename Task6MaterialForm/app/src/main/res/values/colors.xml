@@ -1,0 +1,18 @@
+<resources>
+    <!-- App palette -->
+    <color name="md_theme_light_primary">#3F51B5</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_background">#FFFFFF</color>
+    <color name="md_theme_light_onBackground">#1A1A1A</color>
+
+    <color name="md_theme_dark_primary">#B9C3FF</color>
+    <color name="md_theme_dark_onPrimary">#1A237E</color>
+    <color name="md_theme_dark_background">#111216</color>
+    <color name="md_theme_dark_onBackground">#E6E6E6</color>
+
+    <!-- Icon background -->
+    <color name="ic_launcher_background">#E8EAF6</color>
+
+    <!-- Splash background -->
+    <color name="splash_background">#3F51B5</color>
+</resources>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MaterialForm</string>
+
+    <string name="title">Форма (Material Design)</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_about">О себе (необязательно)</string>
+    <string name="btn_submit">Отправить</string>
+    <string name="hint_footer">Подсказка: пароль минимум 6 символов.</string>
+
+    <string name="error_required">Обязательное поле</string>
+    <string name="error_password">Минимум 6 символов</string>
+
+    <string name="toast_submitted">Отправлено ✅\nИмя: %1$s\nEmail: %2$s\nО себе: %3$s</string>
+</resources>
